@@ -224,3 +224,9 @@
 		background: #67c5ff;
 		color: white;
 	}
+
+    .clearText {
+        text-indent:1000%;
+        white-space:nowrap;
+        overflow:hidden;
+    }
